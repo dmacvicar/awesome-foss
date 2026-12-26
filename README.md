@@ -47,6 +47,10 @@ It is not a crowdsourced collection, but a personal list. Think of "Duncan award
 
 * [Syncthing](https://syncthing.net/) - Continuous File Synchronization
 
+## Mobile & Productivity
+
+* [Annapurna](https://github.com/ShashankS1011/Annapurna) - Offline-first, zero-tracker native Android family cookbook, 7-day meal planner, and hands-free kitchen assistant.
+
 ## Security & Privacy
 
 * [uBlock Origin](https://addons.mozilla.org/firefox/addon/ublock-origin/) - Ad blocker
